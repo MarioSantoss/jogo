@@ -1,0 +1,21 @@
+{
+  "name": "A Lenda do Cristal",
+  "short_name": "Cristal",
+  "description": "Uma aventura de plataforma para reunir cristais e salvar o reino.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#10172c",
+  "theme_color": "#10172c",
+  "lang": "pt-BR",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
